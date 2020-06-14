@@ -1,1 +1,3 @@
-f
+McViewer integrates a very interesting social aspect which is why I like to think of this site as more of a network then a user-based website.
+
+Firstly, the Global Network page allows users to see what recent searches have been taking place by everyone on the McViewer network. From this page, they can create a Private Network, which their friends can join using a custom referral code that they can input on the Global Network page! In a private network, only those who are members can see the searches that other members of the same private network are making. Users can access all of their private networks using the sidebar dropdown menu. The private network dropdown is only seen on the sidebar if the user is a member of a private network.
